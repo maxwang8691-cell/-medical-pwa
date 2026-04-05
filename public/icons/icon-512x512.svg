@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <!-- Background -->
+  <rect width="512" height="512" fill="#2563eb" rx="85"/>
+  
+  <!-- Medical Cross -->
+  <g fill="white">
+    <!-- Vertical bar -->
+    <rect x="214" y="128" width="84" height="256" rx="16"/>
+    <!-- Horizontal bar -->
+    <rect x="128" y="214" width="256" height="84" rx="16"/>
+  </g>
+  
+  <!-- Stethoscope accent -->
+  <path d="M400 170c0-14-8-26-22-35" stroke="white" stroke-width="18" fill="none" stroke-linecap="round"/>
+  <circle cx="400" cy="146" r="14" fill="white"/>
+</svg>
